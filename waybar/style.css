@@ -1,0 +1,80 @@
+* {
+    border: none;
+    font-family: "JetBrainsMono";
+    font-size: 12px;
+
+    font-weight: 700;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+tooltip {
+  background: rgba(43, 48, 59, 0.5);
+  border: 1px solid rgba(100, 114, 125, 0.5);
+}
+tooltip label {
+  color: gray;
+}
+
+#workspaces {
+	transition: all 150ms ease-in-out;
+}
+
+#workspaces button {
+	transition: all 150ms ease-in-out;
+	padding: 3px 5px;
+	margin: 0px 2px;
+	background: gray;
+	color: alpha(#e8eaed, 0.8);
+	border: 1px alpha(#e8eaed, 0.8);
+	border-radius: 10px;
+}
+
+#workspaces button.active {
+	min-width: 30px;
+	padding: 3px 5px;
+	margin: 0px 2px;
+	color: gray;
+	background: #e8eaed;
+	border: 1px solid gray;
+	border-radius: 10px;
+}
+
+#clock {
+	font-weight: 800;
+  color: #3D3D3D;
+}
+
+#idle_inhibitor,
+#battery,
+#pulseaudio,
+#network,
+#temperature {
+	background-color: #5C7285;
+	padding: 3px 5px;
+	margin: 0px 5px;
+	border-radius: 5px;
+  color: #3D3D3D;
+}
+
+
+#pulseaudio {
+	background-color: #818C78;
+}
+
+#network {
+	background-color: #A7B49E;
+}
+
+#temperature {
+	background-color: #E2E0C8;
+}
+
+#idle_inhibitor {
+  background-color: #E2E0C8;
+}
