@@ -34,8 +34,7 @@ vim.pack.add({
   { src = "https://github.com/mason-org/mason-lspconfig.nvim" },      -- Mason lsp
   { src = "https://github.com/neovim/nvim-lspconfig" },
   { src = "https://github.com/3rd/image.nvim.git" },                  -- Neovim image
-  { src = "https://github.com/benlubas/molten-nvim" },
-  { src = "https://github.com/linux-cultist/venv-selector.nvim" },
+  { src = "https://github.com/lervag/vimtex.git"},
 })
 
 
@@ -74,8 +73,10 @@ require('plugins.mason')
 require('plugins.image')
 
 -- WhichPy
-require('plugins.venv-selector')
 require('plugins.telescope')
+
+-- VimTex
+require('plugins.vimtex')
 
 
 
